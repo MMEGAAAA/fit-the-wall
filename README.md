@@ -2,7 +2,11 @@
 
 Walls come towards you with a body-shaped hole in them. Copy the shape with your body before the wall hits you. The camera sees you, your own room is the background, and every wall comes faster than the last one.
 
-## Play on a computer
+## [Play it in your browser](https://mmegaaaa.github.io/fit-the-wall/)
+
+Works on computers and phones. Allow the camera, step back and raise both hands.
+
+## Run it on your own computer
 
 You need Python 3, a camera and internet (the body tracking and the 3D library load online).
 
@@ -15,13 +19,13 @@ bash "Play Fit the Wall.command"
 
 The game opens at `http://localhost:8777`. On Windows, run `python -m http.server 8777` in the folder and open that address yourself.
 
-## Play on a phone
+## Run it on a phone from your computer
 
 ```
 bash "Play on Phone.command"
 ```
 
-Scan the code with a phone on the same Wi-Fi. The phone shows a certificate warning the first time, because your computer made the certificate itself. On a normal https website the game opens without a warning.
+Scan the code with a phone on the same Wi-Fi. The phone shows a certificate warning the first time, because your computer made the certificate itself. The browser link above has no warning.
 
 ## How to play
 
