@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Play on your phone</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rammetto+One&family=Nunito:wght@700;900&display=swap"><link rel="stylesheet" href="style.css">
+<style>html,body{height:auto;min-height:100%;overflow:auto;background:var(--foam);color:var(--ink);user-select:text;-webkit-user-select:text}main{max-width:960px;margin:0 auto;padding:7vh 24px;display:flex;gap:56px;flex-wrap:wrap;align-items:center}main>div{flex:1 1 380px}h1{font-size:clamp(38px,6vw,64px);margin-bottom:22px}ol{padding-left:1.3em;font-size:20px;display:grid;gap:14px}#qr{flex:0 0 320px;background:#fff;border-radius:18px;padding:22px}#qr svg{width:100%;height:auto;display:block}a{color:inherit;overflow-wrap:anywhere}</style>
+</head><body><main><div><h1>Play on your phone</h1><ol>
+<li>Connect the phone to the same Wi-Fi as this computer.</li><li>Scan the code with the phone camera, or open <a id="u"></a></li>
+<li>The phone warns that the page is not private, because this computer made the certificate itself. iPhone: Show Details, then visit this website. Android: Advanced, then Proceed.</li>
+<li>Allow the camera, lean the phone upright and step back 2 to 3 metres.</li></ol></div><div id="qr"></div></main>
+<script type="module">
+const u = new URLSearchParams(location.search).get('u') || '', a = document.getElementById('u');
+if (/^https:\/\/[\d.]+:\d+$/.test(u)) { a.href = a.textContent = u;
+  const { default: qr } = await import('https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/+esm'); const c = qr(0, 'M'); c.addData(u); c.make(); document.getElementById('qr').innerHTML = c.createSvgTag({ cellSize: 8, margin: 0, scalable: true }); }
+</script></body></html>

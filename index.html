@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#06343d"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Fit the wall">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<title>Fit the wall</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rammetto+One&family=Nunito:wght@700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+</head><body>
+<canvas id="gl"></canvas><canvas id="ink"></canvas>
+
+<div id="hud" hidden>
+  <div class="side" id="p0"><b class="who"></b><span class="score">0</span><span class="extra"></span></div>
+  <div id="mid"><div id="pose"></div><div id="count"></div></div>
+  <div class="side right" id="p1"><b class="who"></b><span class="score">0</span><span class="extra"></span></div>
+</div>
+<div id="bar" hidden><i></i></div>
+<div id="big"></div>
+<div id="pop0" class="pop"></div><div id="pop1" class="pop"></div>
+
+<section id="setup" hidden><div id="tip"></div><div id="cards"></div><p id="close-tip"></p></section>
+
+<section id="menu">
+  <svg id="art" aria-hidden="true"></svg>
+  <div id="panel">
+    <h1>Fit the wall</h1>
+    <p>A wall is coming. Copy the shape of the hole with your body before it hits you.</p>
+    <div class="row"><button id="one">1 player</button><button id="two">2 players</button></div>
+    <p id="status" role="status">Stand 2 to 3 metres back, with light on your front.</p>
+    <p class="small">Your video stays on this device.</p>
+  </div>
+</section>
+
+<section id="over" hidden>
+  <h2 id="result"></h2><p id="line"></p><div id="photos"></div>
+  <div class="row"><button id="again">Play again</button><button id="save" hidden>Save photos</button><button id="home">Menu</button></div>
+  <p id="raise"></p>
+</section>
+
+<div id="tools">
+  <select id="cam" aria-label="Camera" hidden></select>
+  <button id="pause" hidden>Pause</button><button id="mute">Sound on</button><button id="full">Full screen</button>
+</div>
+<script type="module" src="game.js"></script>
+</body></html>
